@@ -1,0 +1,27 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or 한국어. Tell us what you think of a release, the website or the docs. If something is broken, please use a [bug report](https://github.com/myconfig-app/myconfig/issues/new?template=bug.yml) instead. Never paste real values, tokens or keys.
+  - type: dropdown
+    id: about
+    attributes:
+      label: About
+      options:
+        - A version of the app
+        - The website
+        - Release notes or docs
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which version or page
+      placeholder: 0.11.1, https://myconfig.app/en/
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+    validations:
+      required: true

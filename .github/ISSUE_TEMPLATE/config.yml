@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Idea or request
+    url: https://github.com/myconfig-app/myconfig/discussions/new?category=ideas
+    about: A new platform, file format, integration or feature MyConfig could support.
+  - name: Feedback on a version or the website
+    url: https://github.com/myconfig-app/myconfig/discussions/new?category=general
+    about: What you think of a release, the website or the docs.
+  - name: Question
+    url: https://github.com/myconfig-app/myconfig/discussions/new?category=q-a
+    about: How to do something with MyConfig.
+  - name: Security vulnerability
+    url: https://github.com/myconfig-app/myconfig/security/advisories/new
+    about: Report privately. Please do not open a public issue.

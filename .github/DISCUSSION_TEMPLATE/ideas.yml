@@ -1,0 +1,41 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or 한국어. Before posting, please look for the same idea and upvote it: votes help decide what comes next.
+
+        Some things MyConfig does not do by design, such as recovering values without your password or recovery key. See [the README](https://github.com/myconfig-app/myconfig#what-myconfig-will-not-do).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Windows or Linux support
+        - File formats and syntax checks
+        - Editor
+        - Keys, Vault and sharing with a team
+        - myconfig CLI
+        - AI agent plugin
+        - Build tool or framework integrations
+        - A new language
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is hard today? What do you do instead?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+      description: How it could work, if you have a picture of it.
+  - type: input
+    id: tools
+    attributes:
+      label: Tools involved
+      description: The tools, frameworks, formats or OS this is about.
+      placeholder: Vite, Terraform, GitHub Actions, Windows 11

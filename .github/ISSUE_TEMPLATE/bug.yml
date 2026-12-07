@@ -1,0 +1,81 @@
+name: Bug report
+description: A value will not encrypt or decrypt, a file saved wrong, or something does not work.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or 한국어.
+
+        **This issue is public. Never paste real values, tokens, `mycfgkey:` lines, key files, Vault backups, passwords or recovery keys**, even in part. Show the problem with fake values and a test key. For something you cannot share here, write to contact@myiam.io. For a security vulnerability, [report it privately](https://github.com/myconfig-app/myconfig/security/advisories/new).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where it happened
+      options:
+        - Encrypting or decrypting values
+        - Showing, copying or changing a value (token bar)
+        - Vault, keys, Touch ID or recovery key
+        - Editing, tabs, find and replace
+        - Library, opening or saving files, changes made outside the app
+        - Search across files
+        - Lock and clipboard
+        - myconfig CLI (run, encrypt, ask, gen, rekey, …)
+        - Approvals from the menu bar
+        - AI agent plugin
+        - Gradle, Spring Boot or Xcode integration
+        - Install, update or uninstall
+        - App screens or settings
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: The steps, if you know them. Say so if it happened only once. If a file is needed, make a small one with fake values and a test key.
+  - type: input
+    id: version
+    attributes:
+      label: MyConfig version
+      description: Shown in Settings > About. For the CLI, `myconfig --version`.
+      placeholder: 0.11.1
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed it
+      options:
+        - Homebrew
+        - DMG download
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: |
+        In the app, Settings > About > Save Diagnostics to a File…, then drag `myconfig-diagnostics.json` here or paste it.
+        It holds only the app and macOS versions, your settings, the library size, the number of keys and the last lines of the app log, with no values, file contents, names or paths. Read it first anyway.
+  - type: checkboxes
+    id: reviewed
+    attributes:
+      label: Before you post
+      options:
+        - label: I read what I posted. It has no real values, tokens, keys, passwords, recovery keys, or private company or personal information.
+          required: true

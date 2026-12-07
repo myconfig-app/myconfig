@@ -1,0 +1,18 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or 한국어. This is public: never paste real values, tokens, keys or private paths.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what have you tried?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MyConfig version
+      description: Shown in Settings > About.
+      placeholder: 0.11.1

@@ -1,0 +1,60 @@
+name: File format or syntax check
+description: A file is highlighted or checked wrong, a secret candidate is missed or wrong, or text shows in the wrong encoding.
+labels: [format, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or 한국어.
+
+        **This issue is public. Never paste real values, tokens, `mycfgkey:` lines, key files, Vault backups, passwords or recovery keys**, even in part. Show the problem with fake values and a test key. For something you cannot share here, write to contact@myiam.io. For a security vulnerability, [report it privately](https://github.com/myconfig-app/myconfig/security/advisories/new).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - Syntax highlighting is wrong
+        - A syntax error or warning is wrong or missing
+        - A secret candidate is missed, or something that is not a secret is marked
+        - The file type is detected wrong
+        - Text shows in the wrong encoding
+        - A format MyConfig does not support yet
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: File type
+      description: The format, and the file name pattern if it matters (not your project's name).
+      placeholder: YAML (docker-compose.yml), .env, HCL, nginx.conf
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: A small sample
+      description: The fewest lines that show the problem, with fake values only.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What MyConfig shows, and what you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MyConfig version
+      description: Shown in Settings > About.
+      placeholder: 0.11.1
+    validations:
+      required: true
+  - type: checkboxes
+    id: reviewed
+    attributes:
+      label: Before you post
+      options:
+        - label: The sample has only fake values, and no real tokens, keys or private information.
+          required: true
